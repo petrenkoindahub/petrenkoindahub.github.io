@@ -5,15 +5,15 @@
 .lab-room{position:absolute;inset:0;z-index:-2;background:url(assets/lab-workstation-v3.png) center/cover no-repeat}
 .lab-room:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#07100c69 0%,#0b110a18 48%,#0a0e0712 78%,#090d0759),linear-gradient(0deg,#0d100c85,transparent 23%,transparent 75%,#090e0c77)}
 .lab-hero-topline{position:relative;z-index:6;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:23px 42px 0;color:#c8c9af}
-.lab-hero-topline>span{font:14px/1.5 Consolas,monospace;letter-spacing:.14em;text-transform:uppercase;text-shadow:0 2px 3px #000}
+.lab-hero-topline>span{font:14px/1.5 'PT Mono',Consolas,monospace;letter-spacing:.14em;text-transform:uppercase;text-shadow:0 2px 3px #000}
 .laboratory-hero .interior-return{margin:0;padding:8px 0;min-height:44px;border-bottom:1px solid #a4ad8f60;color:#c6c7af;font-size:14px;text-shadow:0 2px 3px #000}
 .laboratory-hero .interior-return:hover{color:#f2deb0}
 .lab-hero-layout{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,470px) minmax(0,352px);justify-content:space-between;gap:65px;align-items:center;padding:42px 80px 76px 62px}
 .lab-identity{min-width:0;padding-bottom:16px}
 .lab-nameplate{position:relative;padding:28px 30px 27px;background:linear-gradient(120deg,#9a9c6c10,#00000012 50%,#02070350),url(assets/worn-painted-steel.png) 50% 50%/cover;border:1px solid #939177a6;box-shadow:inset 0 0 0 4px #151b16,inset 0 0 0 5px #666a5266,0 14px 22px #030805c4,4px 5px 1px #040904b3;transform:rotate(-.8deg)}
-.lab-interior .lab-plate-label{font:12px/1.5 Consolas,monospace;text-transform:uppercase;letter-spacing:.08em;color:#c8c3a3;margin:0 0 15px}
+.lab-interior .lab-plate-label{font:12px/1.5 'PT Mono',Consolas,monospace;text-transform:uppercase;letter-spacing:.08em;color:#c8c3a3;margin:0 0 15px}
 .lab-interior .laboratory-hero #lobby-title{font:900 clamp(64px,6.1vw,90px)/.98 Onest,Arial,sans-serif;letter-spacing:-.065em;color:#e1d2a7;text-shadow:0 2px 0 #080e08,0 -1px 0 #fff1cb30;margin:0}
-.lab-interior .laboratory-hero .interior-tagline{font:14px/1.5 Consolas,monospace;margin-top:21px;color:#d0c9a9}
+.lab-interior .laboratory-hero .interior-tagline{font:14px/1.5 'PT Mono',Consolas,monospace;margin-top:21px;color:#d0c9a9}
 .lab-rivet{position:absolute;width:9px;height:9px;border-radius:50%;background:linear-gradient(135deg,#9e9e81,#3a4035 42%,#111911 45%,#a0a082 52%,#41483b 57%);box-shadow:0 1px 1px #020602,inset 0 0 0 1px #777c6066}
 .lab-rivet-tl{left:10px;top:10px}.lab-rivet-tr{right:10px;top:10px}.lab-rivet-bl{left:10px;bottom:10px}.lab-rivet-br{right:10px;bottom:10px}
 .lab-interior .lab-introduction{font-size:25px;line-height:1.38;font-weight:550;letter-spacing:-.025em;color:#e1e1cf;margin:32px 2px 13px;text-shadow:0 2px 6px #000}
@@ -28,21 +28,21 @@
 .lab-project-file:after{content:"";position:absolute;z-index:2;left:10px;right:8px;top:0;bottom:0;pointer-events:none;background:linear-gradient(179deg,transparent 48%,#3a331f12 49.3%,#f3e3aa21 49.5%,transparent 50%),linear-gradient(90deg,transparent 68%,#f2e4ad11 69%,#4d462811 69.2%,transparent 70%);box-shadow:inset -1px 0 #e7d6a566}
 .lab-paperclip{position:absolute;right:33px;top:-13px;width:18px;height:55px;z-index:3;border:3px solid #7c7b69;border-bottom-color:#a3a28a;border-radius:10px;box-shadow:1px 2px 2px #0007,inset 1px 1px 0 #d6d1b0;transform:rotate(7deg)}
 .lab-paperclip:before{content:"";position:absolute;left:2px;right:1px;top:-2px;height:39px;border:2px solid #b0ab8c;border-radius:8px;box-shadow:1px 1px 1px #514b35}
-.lab-file-heading{display:flex;gap:10px;justify-content:space-between;align-items:center;margin:0 0 17px;padding-bottom:12px;border-bottom:1px solid #584f3545;font:12px/1.4 Consolas,monospace;text-transform:uppercase;letter-spacing:.04em}
+.lab-file-heading{display:flex;gap:10px;justify-content:space-between;align-items:center;margin:0 0 17px;padding-bottom:12px;border-bottom:1px solid #584f3545;font:12px/1.4 'PT Mono',Consolas,monospace;text-transform:uppercase;letter-spacing:.04em}
 .lab-file-heading>span{padding:3px 5px;border:1px solid #7760357a;color:#5f472d;transform:rotate(-4deg);font-size:11px}
 .lab-interior .lab-project-file #hero-project-title{font:800 46px/.98 Onest,Arial,sans-serif;letter-spacing:-.06em;color:#292f25;margin:0 0 16px}
-.lab-interior .lab-project-file #hero-project-title>span{display:block;font:15px/1.4 Consolas,monospace;letter-spacing:.14em;text-transform:uppercase;margin-top:8px;color:#504b32}
+.lab-interior .lab-project-file #hero-project-title>span{display:block;font:15px/1.4 'PT Mono',Consolas,monospace;letter-spacing:.14em;text-transform:uppercase;margin-top:8px;color:#504b32}
 .lab-file-photo{position:relative;background:#d3c8a3;padding:5px 5px 21px;box-shadow:0 2px 3px #332f2061;border:1px solid #eee0b14a;transform:rotate(-1.5deg);margin-bottom:19px!important}
 .lab-interior .lab-file-photo img{width:100%;height:136px;object-fit:cover;object-position:50% 48%;filter:sepia(.3) saturate(.65) contrast(.9)}
-.lab-file-photo figcaption{position:absolute;bottom:4px;left:8px;right:8px;font:11px/1.3 Consolas,monospace;color:#4c4b38}
+.lab-file-photo figcaption{position:absolute;bottom:4px;left:8px;right:8px;font:11px/1.3 'PT Mono',Consolas,monospace;color:#4c4b38}
 .lab-interior .lab-file-definition{font-size:14px;line-height:1.5;color:#393b2c}
 .lab-file-definition strong{font-weight:650}
 .lab-interior .lab-file-description{font-size:14px;line-height:1.55;margin-top:13px;color:#3c3c2c}
-.lab-file-bottom{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:18px;border-top:1px solid #5c553b5c;padding-top:11px;font:12px/1.4 Consolas,monospace}
+.lab-file-bottom{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:18px;border-top:1px solid #5c553b5c;padding-top:11px;font:12px/1.4 'PT Mono',Consolas,monospace}
 .lab-file-bottom>a{font:600 14px/1.5 Onest,Arial,sans-serif;color:#343c29!important;min-height:34px;display:inline-flex;align-items:center;border-bottom:1px solid #555c3c}
 .lab-file-bottom>a:hover{color:#0c1907!important;border-color:currentColor}
 .lab-interior .interior-nav{position:relative;background:linear-gradient(#7a846128,#050a0670),url(assets/worn-painted-steel.png) center/cover;border-top:1px solid #8889707a;border-bottom:1px solid #050b04;box-shadow:inset 0 3px 0 #060c0670,0 6px 15px #0005;padding:0 35px}
-.lab-interior .interior-nav a{font:14px/1.4 Consolas,monospace;padding:19px 23px;color:#cecbb1}
+.lab-interior .interior-nav a{font:14px/1.4 'PT Mono',Consolas,monospace;padding:19px 23px;color:#cecbb1}
 .lab-interior .interior-nav a:hover{background:#a7a7801f;color:#f0dfae}
 @media(min-width:1600px){.lab-interior .laboratory-hero{min-height:760px}.lab-hero-layout{padding-top:55px;padding-bottom:96px}.lab-project-file{margin-top:27px}}
 @media(max-width:1100px){.lab-hero-layout{padding:42px 46px 66px 38px;gap:48px;grid-template-columns:minmax(0,430px) minmax(0,320px)}.lab-nameplate{padding:27px 26px}.lab-interior .laboratory-hero #lobby-title{font-size:74px}.lab-plate-label{letter-spacing:0!important;font-size:11px!important}.lab-project-file{}.lab-hero-topline{padding-inline:34px}.lab-interior .lab-introduction{font-size:24px}.lab-interior .laboratory-hero{min-height:680px}}

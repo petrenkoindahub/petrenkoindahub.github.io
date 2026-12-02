@@ -9,17 +9,17 @@
 #lab-projects .interior-feature-image{position:relative;min-width:0;width:100%;min-height:0;aspect-ratio:auto;padding:9px 9px 17px;background:linear-gradient(130deg,#d8cfaa,#c1b58e);border:1px solid #ece0b777;box-shadow:2px 4px 4px #332e1d7a,7px 11px 11px #2b2a1a55;overflow:visible;transform:rotate(-1.1deg)}
 #lab-projects .interior-feature-image:after{display:none}
 #lab-projects .interior-feature-image img{position:static;inset:auto;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:center;filter:saturate(.66) sepia(.13) contrast(.95);border:1px solid #3b3a2d5e}
-#lab-projects .interior-feature-image figcaption{position:static;inset:auto;padding:11px 4px 0;background:none;color:#424333;font:12px/1.5 Consolas,monospace}
+#lab-projects .interior-feature-image figcaption{position:static;inset:auto;padding:11px 4px 0;background:none;color:#424333;font:12px/1.5 'PT Mono',Consolas,monospace}
 #lab-projects .project-photo-clip{position:absolute;z-index:3;left:46px;top:calc(50% - 190px);width:16px;height:48px;border:3px solid #7f7c65;border-radius:9px;box-shadow:1px 2px 2px #1a1e1366,inset 1px 1px 0 #cfc4a1;transform:rotate(-9deg);pointer-events:none}
 #lab-projects .project-photo-clip:after{content:"";position:absolute;left:2px;right:1px;top:-2px;height:33px;border:2px solid #aca58a;border-radius:8px}
 #lab-projects .interior-project-copy{position:relative;min-width:0;padding:27px 28px 26px;background:linear-gradient(115deg,#e6ddbc83,#d9cda747 72%,#a99b6d33),url(assets/handled-paper.png) 53% center/cover;color:#303526;border:1px solid #ab9e775e;box-shadow:inset 1px 0 5px #3b39252b,2px 3px 3px #302d1b38}
-#lab-projects .interior-project-copy .interior-project-status{display:inline-block;margin:0 0 19px;padding:5px 8px;border:1px solid #72523b8c;color:#64452f;font:12px/1.5 Consolas,monospace;letter-spacing:.02em;transform:rotate(-1.4deg)}
+#lab-projects .interior-project-copy .interior-project-status{display:inline-block;margin:0 0 19px;padding:5px 8px;border:1px solid #72523b8c;color:#64452f;font:12px/1.5 'PT Mono',Consolas,monospace;letter-spacing:.02em;transform:rotate(-1.4deg)}
 #lab-projects .interior-project-copy h3{color:#2e3528;font-size:64px;margin-bottom:19px;text-shadow:0 1px #efe7c03b}
 #lab-projects .interior-game-definition{font-size:16px;line-height:1.5;color:#434736;margin-bottom:18px}
 #lab-projects .interior-game-definition strong{font-weight:650;color:#303628}
 #lab-projects .interior-project-copy>p:not([class]){font-size:16px;line-height:1.65;color:#343b2b}
 #lab-projects .interior-project-facts{gap:18px 24px;margin:22px 0 15px;padding:14px 0;border-color:#5e634249}
-#lab-projects .interior-project-facts dt{color:#50553e;font:12px/1.5 Consolas,monospace;margin-bottom:5px}
+#lab-projects .interior-project-facts dt{color:#50553e;font:12px/1.5 'PT Mono',Consolas,monospace;margin-bottom:5px}
 #lab-projects .interior-project-facts dd{color:#2e3826;font-size:16px;font-weight:550}
 #lab-projects .interior-stages{margin-bottom:10px}
 #lab-projects .interior-stages summary{font-size:16px;min-height:44px;color:#343e2b;line-height:1.5}
@@ -39,7 +39,7 @@
 #lab-projects .interior-project-legacy{position:relative;display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:28px;align-items:center;padding:26px 30px 27px;margin-right:15px;background:linear-gradient(110deg,#615e3a3d,#131b0f82),url(assets/worn-painted-steel.png) 40% 65%/cover;border:1px solid #888369a1;box-shadow:inset 0 0 0 4px #131c1399,0 10px 19px #0007;transform:rotate(-.25deg)}
 #lab-projects .interior-project-legacy:before{content:"";position:absolute;top:-11px;right:33px;width:102px;height:10px;background:linear-gradient(100deg,#707254,#3d4736);border:1px solid #8b8c6d8f;border-bottom:0;box-shadow:0 -2px 3px #0005;pointer-events:none}
 #lab-projects .interior-project-legacy>img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;padding:6px 6px 16px;background:#c5bb95;border:1px solid #d5caa1;box-shadow:3px 5px 7px #0009;transform:rotate(.9deg);filter:saturate(.7) sepia(.08)}
-#lab-projects .interior-project-legacy .interior-project-status{display:inline-block;background:#c7bd975e;border:1px solid #9d9b788a;padding:5px 8px;color:#e0d5ae;font:12px/1.5 Consolas,monospace;margin-bottom:15px;letter-spacing:.02em}
+#lab-projects .interior-project-legacy .interior-project-status{display:inline-block;background:#c7bd975e;border:1px solid #9d9b788a;padding:5px 8px;color:#e0d5ae;font:12px/1.5 'PT Mono',Consolas,monospace;margin-bottom:15px;letter-spacing:.02em}
 #lab-projects .interior-project-legacy h3{color:#dfd7b4;font-size:31px;margin-bottom:13px;text-shadow:0 2px 2px #070e05}
 #lab-projects .interior-project-legacy p:not([class]){color:#d0d2ba;font-size:16px;line-height:1.65;margin-bottom:11px}
 #lab-projects .interior-project-legacy .interior-text-link{color:#dfcf98!important;border-color:#aaa1708c}

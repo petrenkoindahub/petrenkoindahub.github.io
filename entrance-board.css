@@ -75,7 +75,7 @@
   background:radial-gradient(circle at 68% 25%,#c1c2a5 0 12%,#737b60 30%,#30382a 72%);
   box-shadow:-1px 2px 2px #0009;
 }
-.entrance-board .notice-card--note{transform:rotate(.75deg);font-family:Consolas,"Courier New",monospace}
+.entrance-board .notice-card--note{transform:rotate(.75deg);font-family:'PT Mono',Consolas,"Courier New",monospace}
 .entrance-board .notice-card--note::after{
   background-image:linear-gradient(140deg,#dfc08c5c,#f1dcad4a),url(assets/handled-paper.png);
   background-position:center,28% 55%;
@@ -96,17 +96,17 @@
 .entrance-board .notice-card--contacts::before{left:auto;right:13px}
 .entrance-board .notice-card-eyebrow{
   margin:0 0 5px;color:#635b40;
-  font:12px/1.25 Consolas,"Courier New",monospace;letter-spacing:.015em;text-transform:uppercase;
+  font:12px/1.25 'PT Mono',Consolas,"Courier New",monospace;letter-spacing:.015em;text-transform:uppercase;
 }
 .entrance-board .notice-card-title{
   margin:0 0 7px;color:#27291f;
-  font:700 19px/1.12 Georgia,"Times New Roman",serif;letter-spacing:-.025em;
+  font:700 19px/1.12 'PT Serif',Georgia,"Times New Roman",serif;letter-spacing:-.025em;
 }
-.entrance-board .notice-card--note .notice-card-title{font:700 17px/1.2 Consolas,"Courier New",monospace;letter-spacing:-.045em}
+.entrance-board .notice-card--note .notice-card-title{font:700 17px/1.2 'PT Mono',Consolas,"Courier New",monospace;letter-spacing:-.045em}
 .entrance-board .notice-card--contacts .notice-card-title{font:750 18px/1.2 Onest,Arial,sans-serif}
 .entrance-board .notice-card-summary{margin:0;color:#363529;font:400 14.5px/1.35 Onest,Arial,sans-serif}
-.entrance-board .notice-card--note .notice-card-summary{font-family:Consolas,"Courier New",monospace;letter-spacing:-.035em}
-.entrance-board .notice-card-meta{margin:6px 0 0;color:#5b5540;font:12px/1.25 Consolas,"Courier New",monospace}
+.entrance-board .notice-card--note .notice-card-summary{font-family:'PT Mono',Consolas,"Courier New",monospace;letter-spacing:-.035em}
+.entrance-board .notice-card-meta{margin:6px 0 0;color:#5b5540;font:12px/1.25 'PT Mono',Consolas,"Courier New",monospace}
 .entrance-board .notice-card:has(.notice-card-read) .notice-card-eyebrow,
 .entrance-board .notice-card:has(.notice-card-read) .notice-card-title,
 .entrance-board .notice-card:has(.notice-card-read) .notice-card-meta{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex-shrink:0}
@@ -196,13 +196,13 @@ dialog.notice-dialog::backdrop{background:#030702d9;backdrop-filter:blur(4px)}
 }
 .notice-dialog .notice-dialog-close:hover{background:#b9b3946b;color:#1e2c18}
 .notice-dialog .notice-dialog-close:focus-visible,.notice-dialog a:focus-visible{outline:2px solid #34472a;outline-offset:3px}
-.notice-dialog .notice-dialog-eyebrow{max-width:calc(100% - 76px);margin:0 0 15px;color:#686047;font:12px/1.5 Consolas,"Courier New",monospace;letter-spacing:.045em;text-transform:uppercase}
-.notice-dialog .notice-dialog-title{margin:0 0 23px;color:#292e21;font:700 30px/1.2 Georgia,"Times New Roman",serif;letter-spacing:-.02em}
+.notice-dialog .notice-dialog-eyebrow{max-width:calc(100% - 76px);margin:0 0 15px;color:#686047;font:12px/1.5 'PT Mono',Consolas,"Courier New",monospace;letter-spacing:.045em;text-transform:uppercase}
+.notice-dialog .notice-dialog-title{margin:0 0 23px;color:#292e21;font:700 30px/1.2 'PT Serif',Georgia,"Times New Roman",serif;letter-spacing:-.02em}
 .notice-dialog .notice-dialog-summary{margin:0 0 21px;color:#4b5039;font:550 16px/1.55 Onest,Arial,sans-serif}
 .notice-dialog .notice-dialog-copy{color:#323628;font:400 16px/1.65 Onest,Arial,sans-serif}
 .notice-dialog .notice-dialog-copy p{margin:0}
 .notice-dialog .notice-dialog-copy p+p{margin-top:17px}
-.notice-dialog .notice-dialog-meta,.notice-dialog .notice-card-meta{margin:22px 0 0;padding-top:13px;border-top:1px solid #7f755751;color:#5c5740;font:13px/1.5 Consolas,"Courier New",monospace}
+.notice-dialog .notice-dialog-meta,.notice-dialog .notice-card-meta{margin:22px 0 0;padding-top:13px;border-top:1px solid #7f755751;color:#5c5740;font:13px/1.5 'PT Mono',Consolas,"Courier New",monospace}
 .notice-dialog .notice-dialog-links,.notice-dialog .notice-card-links{display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:20px}
 .notice-dialog .notice-dialog-links a,.notice-dialog .notice-card-links a{display:inline-flex;align-items:center;min-height:44px;color:#35472b;font:600 16px/1.5 Onest,Arial,sans-serif;text-decoration:underline;text-underline-offset:4px}
 @media(max-width:539px){

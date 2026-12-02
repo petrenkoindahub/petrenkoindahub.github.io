@@ -1,7 +1,7 @@
 /* The indicator is mounted on the keypad case. Its label stays beside it. */
 :root{--lock-x:calc(var(--room-left) + .583583 * var(--room-width));--lock-y:calc(var(--room-top) + .505308 * var(--room-height))}
 .entrance-scene .entry-door-stage .lock-controls{position:absolute;inset:0;z-index:1;pointer-events:none}
-.entrance-scene .entry-door-stage .lock-controls .lock-status{position:fixed;left:var(--lock-x);top:var(--lock-y);right:auto;bottom:auto;transform:none;display:block;width:0;height:0;padding:0;background:none;border:0;color:#d3c7a9;font:12px/1.45 Consolas,"Courier New",monospace;letter-spacing:0;text-shadow:0 1px 3px #000,0 2px 8px #000;pointer-events:none}
+.entrance-scene .entry-door-stage .lock-controls .lock-status{position:fixed;left:var(--lock-x);top:var(--lock-y);right:auto;bottom:auto;transform:none;display:block;width:0;height:0;padding:0;background:none;border:0;color:#d3c7a9;font:12px/1.45 'PT Mono',Consolas,"Courier New",monospace;letter-spacing:0;text-shadow:0 1px 3px #000,0 2px 8px #000;pointer-events:none}
 .entrance-scene .entry-door-stage .lock-controls #door-status{position:absolute;right:13px;top:-9px;width:166px;text-align:right}
 .entrance-scene .entry-door-stage .lock-controls .status-led{position:absolute;left:0;top:0;transform:translate(-50%,-50%);width:5px;height:5px;box-shadow:0 0 5px #c94b2d88,inset 0 1px 1px #ffc3a8}
 .door-open .entrance-scene .entry-door-stage .lock-controls .status-led{box-shadow:0 0 8px #78b444,inset 0 1px 1px #d6f8a8}

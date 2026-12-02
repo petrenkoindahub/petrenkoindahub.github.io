@@ -16,7 +16,7 @@
   border: 1px solid #a8ac8b66;
   background: #182019ed;
   color: #e0d9bd;
-  font: calc(12px / var(--scale, 1)) / 1.15 Consolas, 'Courier New', monospace;
+  font: calc(12px / var(--scale, 1)) / 1.15 'PT Mono',Consolas, 'Courier New', monospace;
   letter-spacing: 0;
   text-align: center;
   text-wrap: balance;
@@ -27,4 +27,8 @@
 .analyzer > #power[aria-pressed="true"] + .power-mode-label {
   border-color: #9cb47788;
   color: #d0e9ac;
+}
+
+@media (max-width: 319px) {
+  .analyzer > .power-mode-label { font-size: calc(11px / var(--scale, 1)); }
 }

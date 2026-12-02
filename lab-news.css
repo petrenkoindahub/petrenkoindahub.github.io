@@ -8,8 +8,8 @@
 #lab-news .lab-news-note{position:relative;display:grid;grid-template-columns:175px minmax(0,1fr);gap:0;padding:31px 32px 26px;background:linear-gradient(120deg,#e3d8b8c2,#d2c49f87 70%,#ab9b6940),url(assets/handled-paper.png) center/cover;color:var(--lab-ink,#303526);border:1px solid #bdad82;box-shadow:1px 3px 0 #6d6446,6px 9px 12px #02060180}
 #lab-news .lab-news-note:before{content:"";position:absolute;top:-11px;left:40px;width:41px;height:23px;background:linear-gradient(125deg,#c2bea19c,#999c765c);border:1px solid #b8b89b61;box-shadow:0 1px 1px #302b1d3b;transform:rotate(-5deg);pointer-events:none}
 #lab-news .lab-news-meta{padding-right:24px;border-right:1px solid #6b6d4a46}
-#lab-news .lab-news-category{display:inline-block;padding:5px 7px;margin:1px 0 13px;color:#65482e;border:1px solid #795a3980;font:14px/1.45 Consolas,monospace;letter-spacing:0;transform:rotate(-1deg)}
-#lab-news .lab-news-meta time{display:block;color:#4c513b;font:14px/1.7 Consolas,monospace}
+#lab-news .lab-news-category{display:inline-block;padding:5px 7px;margin:1px 0 13px;color:#65482e;border:1px solid #795a3980;font:14px/1.45 'PT Mono',Consolas,monospace;letter-spacing:0;transform:rotate(-1deg)}
+#lab-news .lab-news-meta time{display:block;color:#4c513b;font:14px/1.7 'PT Mono',Consolas,monospace}
 #lab-news .lab-news-copy{min-width:0;padding-left:28px}
 #lab-news .lab-news-copy h3{margin:0 0 14px;color:#303928;font-size:30px;line-height:1.24;letter-spacing:-.035em;text-wrap:balance}
 #lab-news .lab-news-summary{font-size:17px;line-height:1.7;color:#39412d}

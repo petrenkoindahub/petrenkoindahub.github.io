@@ -2,22 +2,22 @@
 #lab-downloads .lab-tool-bench{position:relative;display:grid;grid-template-columns:1.16fr 1fr;gap:44px;align-items:center;padding:10px 8px 30px}
 #lab-downloads .lab-tool-bench:before{content:"";position:absolute;z-index:-1;left:-14px;right:-14px;top:55%;bottom:0;background:linear-gradient(#474a3422,#0b100a55),url(assets/worn-painted-steel.png) center/cover;border-bottom:10px solid #1c2518;box-shadow:0 2px 0 #8c8a6380,0 18px 23px #000a,inset 0 1px #b4b28750;transform:skewY(-.5deg)}
 #lab-downloads .lab-launcher-case{position:relative;margin:0;padding:24px 22px 18px;background:linear-gradient(135deg,#a3a7881c,#0000001c 60%,#030a0375),url(assets/worn-painted-steel.png) center/cover;border:1px solid #9b9c7a8f;box-shadow:inset 0 0 0 5px #1a2418,inset 0 0 0 6px #777d5c66,5px 8px 0 #080f08,12px 24px 22px #000b;transform:rotate(-.7deg)}
-#lab-downloads .lab-case-label{display:flex;justify-content:space-between;align-items:center;gap:14px;margin:0 0 19px;font:13px/1.4 Consolas,monospace;color:#cfc8a9;text-shadow:0 1px #000}
+#lab-downloads .lab-case-label{display:flex;justify-content:space-between;align-items:center;gap:14px;margin:0 0 19px;font:13px/1.4 'PT Mono',Consolas,monospace;color:#cfc8a9;text-shadow:0 1px #000}
 #lab-downloads .lab-case-label>span:first-child{font-weight:700;letter-spacing:.12em}
 #lab-downloads .lab-launcher-screen{padding:9px;background:#090f0a;box-shadow:inset 2px 3px 6px #000,inset -1px -1px #8e94703d;border:1px solid #8e967147}
 #lab-downloads .lab-launcher-screen img{display:block;width:100%;height:auto;border:1px solid #050a06;filter:saturate(.85)}
-#lab-downloads .lab-launcher-case figcaption{font:12px/1.6 Consolas,monospace;color:#c0c4a5;padding:16px 2px 9px}
+#lab-downloads .lab-launcher-case figcaption{font:12px/1.6 'PT Mono',Consolas,monospace;color:#c0c4a5;padding:16px 2px 9px}
 #lab-downloads .lab-case-vents{width:82px;height:20px;margin-left:auto;background:repeating-linear-gradient(90deg,#030903 0 4px,#525c3c66 4px 6px,transparent 6px 10px);opacity:.8;border-bottom:1px solid #777e5870}
 #lab-downloads .lab-tool-instructions{position:relative;margin:10px 2px 6px;transform:rotate(.7deg);min-width:0}
 #lab-downloads .lab-tool-instructions:before{content:"";position:absolute;inset:8px -7px -8px 5px;background:linear-gradient(#7a75553d,#5c55383d),url(assets/handled-paper.png) center/cover;transform:rotate(-1.7deg);border:1px solid #8c805b;box-shadow:3px 8px 8px #0008;z-index:-1}
 #lab-downloads .lab-tool-instructions:after{content:"";position:absolute;left:34px;top:-11px;width:55px;height:21px;background:#8583659c;border-left:1px dashed #b7b18b96;border-right:1px dashed #484e3596;box-shadow:0 1px 1px #10190b55;transform:rotate(-9deg);opacity:.85;pointer-events:none}
 #lab-downloads .lab-instruction-paper{position:relative;padding:29px 30px 27px;background:linear-gradient(115deg,#e5daba63,#d9cba64d 75%,#b7a17133),url(assets/handled-paper.png) center/cover;border:1px solid #c9ba8e;box-shadow:1px 3px 0 #87794e,5px 14px 20px #0008;color:#303526}
-#lab-downloads .lab-instruction-label{font:12px/1.5 Consolas,monospace;letter-spacing:.12em;text-transform:uppercase;border-bottom:1px solid #6b654540;padding-bottom:12px;margin-bottom:17px;color:#55533b}
+#lab-downloads .lab-instruction-label{font:12px/1.5 'PT Mono',Consolas,monospace;letter-spacing:.12em;text-transform:uppercase;border-bottom:1px solid #6b654540;padding-bottom:12px;margin-bottom:17px;color:#55533b}
 #lab-downloads .lab-instruction-paper h3{font-size:28px;color:#303526;margin:0 0 15px}
 #lab-downloads .lab-instruction-paper>p:not([class]){font-size:16px;line-height:1.65;color:#303526}
 #lab-downloads .interior-download-button{width:100%;margin:23px 0 13px;padding:15px 17px;text-align:center;min-height:54px;background:linear-gradient(#8d967a2d,#192b1c73),url(assets/worn-painted-steel.png) center/500px auto;border:1px solid #626b4b;box-shadow:inset 0 0 0 3px #1c2b1a,0 4px 1px #46482a99,0 6px 9px #40351b66;color:#f0e0b2!important;text-shadow:0 1px #000;font-size:16px;font-weight:600}
 #lab-downloads .interior-download-button:hover{filter:brightness(1.13)}
-#lab-downloads .interior-download-meta{font:13px/1.6 Consolas,monospace;color:#4f5138;margin-bottom:17px}
+#lab-downloads .interior-download-meta{font:13px/1.6 'PT Mono',Consolas,monospace;color:#4f5138;margin-bottom:17px}
 #lab-downloads .interior-download-note{font-size:16px;line-height:1.6;color:#3f4532;margin-bottom:8px}
 #lab-downloads .interior-text-link{color:#304426!important;border-color:#45573b88;font-size:14px;font-weight:600}
 #lab-downloads .interior-text-link:hover{color:#12290d!important;border-color:currentColor}

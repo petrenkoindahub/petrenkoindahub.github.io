@@ -1,0 +1,10 @@
+LAB X12 self-hosted fonts
+
+Onest: existing project font, variable weight 100–900; Onest-OFL.txt.
+PT Mono Regular: ParaType, SIL Open Font License 1.1; PTMono-OFL.txt.
+https://github.com/google/fonts/tree/main/ofl/ptmono
+Source file: PTM55FT.ttf (renamed PTMono-Regular.ttf, binary unchanged).
+PT Serif Bold: ParaType, SIL Open Font License 1.1; PTSerif-OFL.txt.
+https://github.com/google/fonts/tree/main/ofl/ptserif
+Source file: PT_Serif-Web-Bold.ttf (renamed PTSerif-Bold.ttf, binary unchanged).
+Retrieved 2026-12-02. Font files are served locally, with Cyrillic coverage.
