@@ -1,7 +1,11 @@
 import {createDecoder,ATTEMPT_LIMIT} from './decoder-engine.mjs';
 import {createHistoryPanel} from './history-panel.mjs';
+import {preloadDecoderSprites} from './decoder-assets.mjs';
 const assetURL=path=>globalThis.LAB_ASSETS?.[path]||path;
+const decoderSprites=preloadDecoderSprites(assetURL);
 const $=s=>document.querySelector(s);
+const powerSprites=decoderSprites.mountPower($('#power img'));
+const lampSprites=Object.fromEntries(['amount','places'].map(key=>[key,decoderSprites.mountLamps($(`#lamps-${key}`))]));
 const engine=createDecoder();
 let connected=false,soundEnabled=true,opening=false;
 let doorEpoch=0,doorTimers=[];
@@ -19,12 +23,12 @@ for(const [key,x,y,w,h] of specs){const button=document.createElement('button');
 // Other controls accept each deliberate click, especially quick OFF→ON resets.
 document.querySelectorAll('[data-action]').forEach(b=>b.addEventListener('click',e=>{if(b.dataset.action==='enter'&&e.detail>1)return;act(b.dataset.action,b.dataset.value,b);}));
 const historyRows=Array.from({length:ATTEMPT_LIMIT},(_,i)=>{const e=document.createElement('button');e.type='button';e.className='history-row';e.addEventListener('click',()=>act('select',i));$('#history').append(e);return e;});
-const historyPanel=createHistoryPanel(index=>act('select',index));
-function resize(){if(!connected)return;const mobile=matchMedia('(max-width:760px)').matches;const width=mobile?388:768,height=mobile?680:370;const scale=$('#hardware-stage').clientWidth/width;$('#rig').style.setProperty('--scale',scale);$('#hardware-stage').style.height=`${height*scale}px`;}
+const historyPanel=createHistoryPanel(index=>act('select',index),decoderSprites);
+function resize(){if(!connected)return;const rig=$('#rig');const scale=$('#hardware-stage').clientWidth/rig.offsetWidth;rig.style.setProperty('--scale',scale);}
 new ResizeObserver(resize).observe($('#hardware-stage'));
 const reasons={'duplicate-digit':'Цифры в варианте не должны повторяться.','incomplete-code':'На проверку отправлен неполный код.','repeated-guess':'Этот вариант уже проверялся.','attempt-limit':'Восемь пробных проверок исчерпаны.'};
-function render(result={}){const s=engine.state();document.body.classList.toggle('alarm-active',s.alarm);$('#power').setAttribute('aria-pressed',s.power);$('#power').setAttribute('aria-label',s.power?'Выключить дешифратор — сбросить подбор и перейти к отправке кода':'Включить дешифратор — анализировать варианты');$('#power img').src=assetURL(`assets/decoder/ui_dec_btn_vkl_${s.power?'t':'e'}.png`);$('#black-screen').hidden=s.power;$('#history').hidden=!s.power;$('#input-display').classList.toggle('alarm',s.alarm);$('#input-display').textContent=s.alarm?'ПОПЫТКА ВЗЛОМА!':s.input;$('#input-display').style.fontSize=!s.alarm&&s.input.length>12?'16px':'';historyRows.forEach((row,i)=>{const entry=s.history[i];row.textContent=entry?.code||'';row.disabled=!entry||!s.power||opening||s.closed;row.classList.toggle('selected',s.selected===i);row.setAttribute('aria-pressed',s.selected===i);row.setAttribute('aria-label',entry?`Показать проверку ${i+1}: ${entry.code}`:`Проверка ${i+1} пока пуста`);});
-  for(const key of ['amount','places']){$(`#lamps-${key}`).src=assetURL(`assets/decoder/ui_dec_light_${s.lamps[key]}.png`);$(`#lamps-${key}`).alt=`${key==='amount'?'Совпавших цифр':'Цифр на своих местах'}: ${s.lamps[key]}`;}
+function render(result={}){const s=engine.state();document.body.classList.toggle('alarm-active',s.alarm);$('#power').setAttribute('aria-pressed',s.power);$('#power').setAttribute('aria-label',s.power?'Выключить дешифратор — сбросить подбор и перейти к отправке кода':'Включить дешифратор — анализировать варианты');powerSprites.show(s.power?1:0);$('#black-screen').hidden=s.power;$('#history').hidden=!s.power;$('#input-display').classList.toggle('alarm',s.alarm);$('#input-display').textContent=s.alarm?'ПОПЫТКА ВЗЛОМА!':s.input;$('#input-display').style.fontSize=!s.alarm&&s.input.length>12?'16px':'';historyRows.forEach((row,i)=>{const entry=s.history[i];row.textContent=entry?.code||'';row.disabled=!entry||!s.power||opening||s.closed;row.classList.toggle('selected',s.selected===i);row.setAttribute('aria-pressed',s.selected===i);row.setAttribute('aria-label',entry?`Показать проверку ${i+1}: ${entry.code}`:`Проверка ${i+1} пока пуста`);});
+  for(const key of ['amount','places'])lampSprites[key].show(s.lamps[key],`${key==='amount'?'Совпавших цифр':'Цифр на своих местах'}: ${s.lamps[key]}`);
   const enter=$('[data-action="enter"]');
   const enterAction=s.power?'Проверить вариант в дешифраторе':'Передать код замку — финальная проверка';
   enter.setAttribute('aria-label',enterAction);enter.title=`Зелёная ↵: ${enterAction.toLowerCase()}`;
@@ -60,7 +64,7 @@ function openDoor(){if(opening)return;historyPanel.close();cancelDoorTransition(
 $('#connect').addEventListener('click',connect);$('#retry').addEventListener('click',connect);$('#replay').addEventListener('click',()=>{cancelDoorTransition();opening=false;engine.dispatch('reset');$('#lobby').hidden=true;$('.entrance-scene').hidden=false;document.body.classList.remove('inside','door-open');disconnect();});
 const manual=$('#manual-dialog');let manualOpener;
 function openManual(e){manualOpener=e.currentTarget;manual.showModal();}
-$('#manual').addEventListener('click',openManual);$('#help-open').addEventListener('click',openManual);manual.addEventListener('close',()=>manualOpener?.focus());manual.addEventListener('click',e=>{if(e.target===manual){const r=manual.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)manual.close();}});
+$('#help-open').addEventListener('click',openManual);manual.addEventListener('close',()=>manualOpener?.focus());manual.addEventListener('click',e=>{if(e.target===manual){const r=manual.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)manual.close();}});
 document.addEventListener('keydown',e=>{
   if(!connected||opening||manual.open||e.ctrlKey||e.altKey||e.metaKey)return;
   const historyFocused=e.target.closest('.history-row');

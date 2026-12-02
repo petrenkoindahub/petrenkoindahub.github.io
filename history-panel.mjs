@@ -1,4 +1,4 @@
-export function createHistoryPanel(onSelect) {
+export function createHistoryPanel(onSelect, sprites) {
   if (typeof onSelect !== 'function') throw new TypeError('History panel requires an onSelect callback');
   const trigger = document.querySelector('#history-open');
   const dialog = document.querySelector('#history-dialog');
@@ -7,10 +7,9 @@ export function createHistoryPanel(onSelect) {
   const feedback = dialog.querySelector('#history-panel-feedback');
   const selectedCode = dialog.querySelector('#history-panel-code');
   const selectedText = dialog.querySelector('#history-panel-summary');
-  const amountLamp = dialog.querySelector('#history-panel-amount');
-  const placesLamp = dialog.querySelector('#history-panel-places');
+  const amountLamp = sprites.mountLamps(dialog.querySelector('#history-panel-amount'));
+  const placesLamp = sprites.mountLamps(dialog.querySelector('#history-panel-places'));
   const mobile = matchMedia('(max-width:760px)');
-  const asset = file => globalThis.LAB_ASSETS?.[file] || file;
   let snapshot = { power: false, history: [], selected: -1, closed: false };
   const enabled = () => snapshot.power && snapshot.history.length > 0 && !snapshot.closed;
 
@@ -60,10 +59,9 @@ export function createHistoryPanel(onSelect) {
     feedback.hidden = !selected;
     selectedCode.textContent = selected?.code || '';
     selectedText.textContent = selected ? `Совпавших цифр: ${selected.amount} из 4. На своих местах: ${selected.places} из 4.` : '';
-    for (const [image, key, label] of [[amountLamp, 'amount', 'Совпавших цифр'], [placesLamp, 'places', 'Цифр на своих местах']]) {
+    for (const [images, key, label] of [[amountLamp, 'amount', 'Совпавших цифр'], [placesLamp, 'places', 'Цифр на своих местах']]) {
       const count = selected?.[key] || 0;
-      image.src = asset(`assets/decoder/ui_dec_light_${count}.png`);
-      image.alt = `${label}: ${count}`;
+      images.show(count, `${label}: ${count}`);
     }
     if (!active || !mobile.matches) close();
   }

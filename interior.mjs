@@ -16,7 +16,7 @@
   const next=viewer.querySelector('[data-viewer-step="1"]');
   const cropProperties=['--crop-scale','--crop-x','--crop-y'];
   const interiorAsset=path=>globalThis.LAB_ASSETS?.[path]||path;
-  let activeGroup='media',selected=0,opener=null,oldOverflow='',request=0;
+  let activeGroup='media',selected=0,opener=null,oldOverflow='',oldRootOverflow='',request=0;
 
   function showImage(index){
     const items=groups[activeGroup];
@@ -55,7 +55,9 @@
       showImage(index);
       if(!viewer.open){
         oldOverflow=document.body.style.overflow;
+        oldRootOverflow=document.documentElement.style.overflow;
         document.body.style.overflow='hidden';
+        document.documentElement.style.overflow='hidden';
         viewer.showModal();
       }
     }));
@@ -78,6 +80,7 @@
     request++;
     viewer.removeAttribute('aria-busy');
     document.body.style.overflow=oldOverflow;
+    document.documentElement.style.overflow=oldRootOverflow;
     opener?.focus({preventScroll:true});
   });
 })();
