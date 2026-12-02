@@ -1,0 +1,11 @@
+/* One coordinate system for the painted room, its mounted notices and lock.
+   Source art: 1669 × 942. Keep door crop and interactive overlays aligned. */
+:root{--room-width:max(100vw,177.1762vh);--room-height:max(56.4410vw,100vh);--room-left:calc(50vw - .5 * var(--room-width));--room-top:calc(50vh - .5 * var(--room-height))}
+.environment .scene{width:var(--room-width);height:var(--room-height);left:var(--room-left);top:var(--room-top);transform:none;background-image:url(assets/lab-entrance-stalker-lock-v5.png)}
+.environment .doorway{left:64.91%;top:32.80%;width:18.32%;height:43.74%}
+.environment .door-leaf{background-image:url(assets/lab-entrance-stalker-lock-v5.png);background-position:79.4674% 58.3007%;background-size:545.8515% 228.6237%}
+@media(min-width:1000px) and (orientation:landscape){
+  body:not(.connected):not(.inside) .entrance-scene{min-height:calc(100svh - 142px);padding:0}
+  body:not(.connected):not(.inside) .entrance-board--mounted{position:fixed;left:calc(var(--room-left) + .178443 * var(--room-width));top:calc(var(--room-top) + .37155 * var(--room-height));width:calc(.258084 * var(--room-width));height:calc(.204883 * var(--room-height));margin:0}
+}
+@media(max-width:1279px) and (orientation:portrait){:root{--room-left:calc(50vw - .69 * var(--room-width))}}

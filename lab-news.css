@@ -1,0 +1,29 @@
+/* The laboratory noticeboard: dated paper notices, readable before expansion. */
+#lab-news{background:radial-gradient(ellipse at 66% 7%,#b5a46a23,transparent 61%),linear-gradient(100deg,#11170ce0,#1a2114ad),url(assets/worn-painted-steel.png) center/1100px auto}
+#lab-news .interior-section-heading{margin-bottom:28px}
+#lab-news .interior-section-heading .interior-kicker{font-size:14px;letter-spacing:.09em}
+#lab-news .lab-news-board{position:relative;display:grid;gap:28px;padding:24px 25px 28px;background:linear-gradient(110deg,#73805a1b,#070d075c),url(assets/worn-painted-steel.png) 35% 70%/cover;border:1px solid #7a816369;box-shadow:inset 0 0 0 5px #111a10a1,0 12px 23px #0007}
+#lab-news .lab-news-board:before,#lab-news .lab-news-board:after{content:"";position:absolute;top:8px;width:7px;height:7px;border-radius:50%;background:linear-gradient(135deg,#a2a17b,#39452d 42%,#10180c 46%,#b7b38a 52%,#435035 59%);box-shadow:0 1px 2px #0009;pointer-events:none}
+#lab-news .lab-news-board:before{left:9px}#lab-news .lab-news-board:after{right:9px}
+#lab-news .lab-news-note{position:relative;display:grid;grid-template-columns:175px minmax(0,1fr);gap:0;padding:31px 32px 26px;background:linear-gradient(120deg,#e3d8b8c2,#d2c49f87 70%,#ab9b6940),url(assets/handled-paper.png) center/cover;color:var(--lab-ink,#303526);border:1px solid #bdad82;box-shadow:1px 3px 0 #6d6446,6px 9px 12px #02060180}
+#lab-news .lab-news-note:before{content:"";position:absolute;top:-11px;left:40px;width:41px;height:23px;background:linear-gradient(125deg,#c2bea19c,#999c765c);border:1px solid #b8b89b61;box-shadow:0 1px 1px #302b1d3b;transform:rotate(-5deg);pointer-events:none}
+#lab-news .lab-news-meta{padding-right:24px;border-right:1px solid #6b6d4a46}
+#lab-news .lab-news-category{display:inline-block;padding:5px 7px;margin:1px 0 13px;color:#65482e;border:1px solid #795a3980;font:14px/1.45 Consolas,monospace;letter-spacing:0;transform:rotate(-1deg)}
+#lab-news .lab-news-meta time{display:block;color:#4c513b;font:14px/1.7 Consolas,monospace}
+#lab-news .lab-news-copy{min-width:0;padding-left:28px}
+#lab-news .lab-news-copy h3{margin:0 0 14px;color:#303928;font-size:30px;line-height:1.24;letter-spacing:-.035em;text-wrap:balance}
+#lab-news .lab-news-summary{font-size:17px;line-height:1.7;color:#39412d}
+#lab-news .lab-news-details{margin-top:13px}
+#lab-news .lab-news-details summary{display:list-item;width:fit-content;max-width:100%;min-height:44px;padding:9px 0;font-size:16px;line-height:1.5;color:#34462b;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px;text-decoration-color:#60704a88}
+#lab-news .lab-news-details summary::marker{color:#4b5d35}
+#lab-news .lab-news-details summary:hover{color:#172c0f;text-decoration-color:currentColor}
+#lab-news .lab-news-full{padding-top:8px;border-top:1px solid #6d704b40}
+#lab-news .lab-news-full p{font-size:16px;line-height:1.75;color:#39422e;margin:12px 0 0}
+#lab-news .lab-news-links{display:flex;flex-wrap:wrap;gap:5px 20px;margin-top:13px}
+#lab-news .lab-news-links a{display:inline-flex;align-items:center;min-height:44px;padding:7px 0;color:#30472a;font-size:16px;line-height:1.5;border-bottom:1px solid #5568458c}
+#lab-news .lab-news-links a:hover{color:#172d10;border-color:currentColor}
+#lab-news .lab-news-details summary:focus-visible,#lab-news .lab-news-links a:focus-visible{outline:2px solid #425333;outline-offset:4px}
+#lab-news .lab-news-empty{font-size:16px;color:#d2d8c4;line-height:1.7;padding:10px}
+@media(max-width:1100px){#lab-news .lab-news-board{padding:23px 20px 26px}#lab-news .lab-news-note{grid-template-columns:155px minmax(0,1fr);padding:28px 25px 24px}#lab-news .lab-news-meta{padding-right:21px}#lab-news .lab-news-copy{padding-left:24px}#lab-news .lab-news-copy h3{font-size:28px}}
+@media(max-width:760px){#lab-news .interior-section-heading{margin-bottom:26px}#lab-news .lab-news-board{padding:20px 12px 22px;gap:26px}#lab-news .lab-news-note{grid-template-columns:1fr;padding:25px 21px 20px}#lab-news .lab-news-meta{display:flex;flex-wrap:wrap;align-items:center;gap:9px 18px;padding:0 0 16px;border-right:0;border-bottom:1px solid #6b6d4a46;margin-bottom:20px}#lab-news .lab-news-category{margin:0;transform:none}#lab-news .lab-news-meta time{font-size:14px}#lab-news .lab-news-copy{padding:0}#lab-news .lab-news-copy h3{font-size:26px;line-height:1.25}#lab-news .lab-news-summary{font-size:16px;line-height:1.7}#lab-news .lab-news-note:before{left:27px}#lab-news .lab-news-links{gap:7px}#lab-news .lab-news-links a{font-size:16px}}
+@media(max-width:400px){#lab-news .lab-news-board{padding-inline:8px}#lab-news .lab-news-note{padding-inline:16px}#lab-news .lab-news-copy h3{font-size:24px}#lab-news .lab-news-meta{gap:10px;margin-bottom:18px}}

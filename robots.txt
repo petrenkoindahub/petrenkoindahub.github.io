@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://labx12.com/sitemap.xml

@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="ru">
+<head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-LN7R3gRJfRkP98/9G5MrS6INJHpq5c8XYwop1vjHFro='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; frame-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#171a16"><title>LAB X12 — команда разработчиков игровых модификаций</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="history-panel.css"><link rel="stylesheet" href="decoder-mode-label.css"><link rel="stylesheet" href="entrance-board.css"><link rel="stylesheet" href="entrance-controls.css"><link rel="stylesheet" href="entrance-scale.css"><link rel="stylesheet" href="interior.css"><link rel="stylesheet" href="lab-hero.css"><link rel="stylesheet" href="lab-sections.css"><link rel="stylesheet" href="lab-news.css"><link rel="stylesheet" href="lab-projects.css"><link rel="stylesheet" href="lab-people-media.css"><link rel="stylesheet" href="lab-downloads.css"><script type="module" src="app.mjs"></script><script type="module" src="noticeboard-viewer.mjs"></script><script type="module" src="interior.mjs"></script>
+<meta name="description" content="Разработка, арт и сообщество. LAB X12 работает над NLC 8 на основе NLC 7 «Я-Меченый» для Windows и Linux. Новости, проекты, команда, медиа и загрузки.">
+<link rel="canonical" href="https://labx12.com/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Новости LAB X12" href="news.xml">
+<link rel="alternate" type="application/feed+json" title="Новости LAB X12" href="feed.json">
+<meta property="og:type" content="website"><meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="LAB X12"><meta property="og:title" content="LAB X12 — команда разработчиков игровых модификаций">
+<meta property="og:description" content="Разработка, арт и сообщество. LAB X12 работает над NLC 8 на основе NLC 7 «Я-Меченый» для Windows и Linux. Новости, проекты, команда, медиа и загрузки."><meta property="og:url" content="https://labx12.com/">
+<meta property="og:image" content="https://labx12.com/assets/lab-workstation-v3.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"LAB X12","url":"https://labx12.com/","description":"Разработка, арт и сообщество. LAB X12 работает над NLC 8 на основе NLC 7 «Я-Меченый» для Windows и Linux. Новости, проекты, команда, медиа и загрузки."}</script>
+<script type="module" src="publication.mjs"></script>
+</head>
+<body>
+<div class="environment" aria-hidden="true"><div class="scene"><div class="doorway"><div class="door-leaf"></div></div></div><div class="vignette"></div></div>
+<header class="utility"><a class="wordmark" href="#entrance" aria-label="Лаборатория X12">LAB <b>X12</b></a><div><button id="help-open" class="utility-button">Как пользоваться</button><button id="sound" class="utility-button" aria-pressed="true">Звук: вкл.</button></div></header>
+<main id="entrance">
+  <section class="entrance-scene" aria-labelledby="entry-title">
+    <div class="entry-door-stage"><div class="lock-controls">
+    <div class="lock-status"><span id="door-status">Дверь заблокирована</span><span class="status-led" aria-hidden="true"></span></div>
+    <div class="connection" id="connection"><button id="connect" class="lock-hotspot" type="button" aria-label="Открыть кодовый замок"></button></div></div>
+    </div>
+    <aside class="entrance-board entrance-board--mounted" aria-labelledby="entry-title">
+      <!-- ENTRANCE_NOTICEBOARD_START -->
+<h1 id="entry-title" class="noticeboard-title">Лаборатория X12</h1>
+<div class="noticeboard-cards" data-count="2">
+  <article class="notice-card notice-card--project" id="notice-nlc8" aria-labelledby="notice-nlc8-title">
+    <p class="notice-card-eyebrow">В разработке</p>
+    <h2 class="notice-card-title" id="notice-nlc8-title">NLC 8: Начало</h2>
+    <p class="notice-card-summary">Модификация для S.T.A.L.K.E.R.: Тень Чернобыля.</p>
+    <p class="notice-card-meta">Windows / Linux</p>
+    <button class="notice-card-read" type="button" data-notice-open="nlc8" aria-haspopup="dialog" aria-controls="notice-dialog" aria-label="Читать: NLC 8: Начало">Читать</button>
+  </article>
+  <article class="notice-card notice-card--note" id="notice-entry" aria-labelledby="notice-entry-title">
+    <p class="notice-card-eyebrow">Служебная записка</p>
+    <h2 class="notice-card-title" id="notice-entry-title">Перед входом</h2>
+    <p class="notice-card-summary">Включите прибор для подбора. Выключите — для проверки кода.</p>
+    <button class="notice-card-read" type="button" data-notice-open="entry" aria-haspopup="dialog" aria-controls="notice-dialog" aria-label="Читать: Перед входом">Читать</button>
+  </article>
+</div>
+<template id="notice-full-nlc8">
+  <p class="notice-dialog-eyebrow">В разработке</p>
+  <h2 class="notice-dialog-title" data-notice-dialog-title>NLC 8: Начало</h2>
+  <p class="notice-dialog-summary">Модификация для S.T.A.L.K.E.R.: Тень Чернобыля.</p>
+  <div class="notice-dialog-copy"><p>Перенос NLC 7 «Я-Меченый» на IX-Ray с сохранением атмосферы и механик оригинала.</p></div>
+  <p class="notice-dialog-meta">Windows / Linux</p>
+  
+</template>
+<template id="notice-full-entry">
+  <p class="notice-dialog-eyebrow">Служебная записка</p>
+  <h2 class="notice-dialog-title" data-notice-dialog-title>Перед входом</h2>
+  <p class="notice-dialog-summary">Включите прибор для подбора. Выключите — для проверки кода.</p>
+  <div class="notice-dialog-copy"><p>Включите тумблер. Наберите четыре разные цифры и нажмите зелёную кнопку ↵: комбинация попадёт на анализ. Доступно восемь анализов.</p><p>Нажимайте на проверенные комбинации в истории, чтобы сравнивать показания ламп. Левый столбец показывает, сколько цифр есть в коде, правый — сколько стоят на своих местах. Каждая зелёная лампа означает одно совпадение; положение лампы не обозначает позицию цифры. Просмотр истории не расходует анализы.</p><p>Когда код найден, запомните его и выключите тумблер. История и счётчик анализов сбросятся, но код замка останется прежним.</p><p>При выключенном приборе введите найденный код ещё раз и нажмите зелёную кнопку ↵. Теперь это окончательная проверка: правильный код откроет дверь.</p></div>
+  
+</template>
+<dialog id="notice-dialog" class="notice-dialog" aria-labelledby="notice-dialog-title">
+  <div class="notice-dialog-sheet">
+    <button class="notice-dialog-close" type="button" data-notice-close aria-label="Закрыть объявление">Закрыть</button>
+    <div data-notice-dialog-content></div>
+  </div>
+</dialog>
+<!-- ENTRANCE_NOTICEBOARD_END -->
+    </aside>
+  </section>
+  <section id="device-workspace" class="device-workspace" aria-label="Дешифратор Вергаса" hidden>
+    <div class="device-heading"><div class="device-heading-labels"><span>ДЕШИФРАТОР ВЕРГАСА</span></div><button id="history-open" type="button" disabled aria-haspopup="dialog">История</button></div>
+    <div class="hardware-stage" id="hardware-stage"><div class="rig" id="rig">
+      <div class="ribbon" aria-hidden="true"></div>
+      <div class="keypad hardware"><div id="input-display" class="input-display" aria-label="Ввод кода" role="status"></div><div id="keypad-buttons"></div></div>
+      <div class="analyzer hardware">
+        <div class="history-screen"><div class="screen-lines" aria-hidden="true"></div><div id="history" class="history-grid" aria-label="История проверок"></div></div>
+        <img id="black-screen" class="black-screen" src="assets/decoder/ui_dec_black_screen.png" alt="">
+        <img class="glass" src="assets/decoder/ui_dec_steklo.png" alt="">
+        <img id="lamps-amount" class="lamps lamps-amount" src="assets/decoder/ui_dec_light_0.png" alt="Совпавших цифр: 0">
+        <img id="lamps-places" class="lamps lamps-places" src="assets/decoder/ui_dec_light_0.png" alt="Цифр на своих местах: 0">
+        <span class="lamp-label lamp-label-a" aria-hidden="true">ЦИФРЫ</span><span class="lamp-label lamp-label-p" aria-hidden="true">МЕСТА</span>
+        <button id="power" class="hardware-button power-button" data-action="power" aria-label="Включить дешифратор" aria-pressed="false" aria-describedby="mode-label"><img src="assets/decoder/ui_dec_btn_vkl_e.png" alt=""></button>
+        <span id="mode-label" class="power-mode-label">ОТКЛ. · ввод в замок</span>
+        <button class="hardware-button history-up" data-action="up" aria-label="Предыдущая проверка"><img class="pressed-sprite" src="assets/decoder/ui_dec_btn_up_t.png" alt=""></button>
+        <button class="hardware-button history-down" data-action="down" aria-label="Следующая проверка"><img class="pressed-sprite" src="assets/decoder/ui_dec_btn_down_t.png" alt=""></button>
+      </div>
+    </div></div>
+    <div class="device-caption"><div class="device-caption-copy"><p id="feedback-live" class="result-line" aria-live="polite" aria-atomic="true" hidden></p><p id="instruction" aria-live="polite">Включите тумблер под экраном, чтобы начать подбор.</p></div><div class="attempts" id="attempts">Проверки <strong>0 / 8</strong></div></div>
+    <div class="device-actions"><button id="retry" class="text-button" hidden>Подключить заново</button><button id="manual" class="text-button">Инструкция Вергаса</button><span class="keyboard-tip">Цифры · Enter · Backspace · ↑ ↓</span></div>
+  </section>
+  <!-- LAB-INTERIOR-START -->
+<section id="lobby" class="lobby lab-interior" aria-labelledby="lobby-title" hidden tabindex="-1">
+  <header class="interior-masthead laboratory-hero">
+    <div class="lab-room" aria-hidden="true"></div>
+    <div class="lab-hero-topline"><span>Лаборатория X12</span><button id="replay" class="interior-return" type="button">Вернуться к двери</button></div>
+    <div class="lab-hero-layout">
+      <div class="lab-identity">
+        <div class="lab-nameplate">
+          <span class="lab-rivet lab-rivet-tl" aria-hidden="true"></span><span class="lab-rivet lab-rivet-tr" aria-hidden="true"></span><span class="lab-rivet lab-rivet-bl" aria-hidden="true"></span><span class="lab-rivet lab-rivet-br" aria-hidden="true"></span>
+          <p class="lab-plate-label">Лаборатория игровых модификаций</p>
+          <h1 id="lobby-title">LAB X12</h1>
+          <p class="interior-tagline">Разработка. Арт. Сообщество.</p>
+        </div>
+        <p class="lab-introduction">Команда разработчиков<br>игровых модификаций.</p>
+        <p class="lab-current-work">Сейчас работаем над NLC 8. Продолжаем NLC 7 «Я-Меченый», сохраняя её атмосферу и игровые принципы.</p>
+        <div class="lab-hero-actions"><a class="lab-projects-button" href="#lab-projects">Наши проекты</a><a class="lab-team-link" href="#lab-team">О команде</a></div>
+      </div>
+      <article class="lab-project-file" aria-labelledby="hero-project-title">
+        <span class="lab-paperclip" aria-hidden="true"></span>
+        <div class="lab-file-sheet">
+        <div class="lab-file-heading"><p>Текущий проект</p><span>В разработке</span></div>
+        <h2 id="hero-project-title">NLC 8<span>Начало</span></h2>
+        <figure class="lab-file-photo"><img src="assets/nlc8-scene.png" alt="Цистерна и заброшенный промышленный комплекс в оригинальном меню NLC" width="1024" height="768"><figcaption>NLC 7 «Я-Меченый»</figcaption></figure>
+        <p class="lab-file-definition">Модификация для<br><strong>S.T.A.L.K.E.R.: Тень Чернобыля</strong></p>
+        <p class="lab-file-description">Перенос NLC 7 «Я-Меченый» на IX-Ray.</p>
+        <div class="lab-file-bottom"><span>Windows / Linux</span><a href="#lab-nlc8-title">О проекте</a></div>
+        </div>
+      </article>
+    </div>
+  </header>
+
+  <nav class="interior-nav" aria-label="Навигация лаборатории">
+    <a href="#lab-news">Новости</a><a href="#lab-projects">Проекты</a><a href="#lab-team">Команда</a><a href="#lab-media">Медиа</a><a href="#lab-downloads">Загрузки</a><a href="#lab-contact">Связь</a>
+  </nav>
+
+  <!-- LAB-SECTION-NEWS-START -->
+<section id="lab-news" class="interior-section lab-news-room" aria-labelledby="lab-news-title">
+  <div class="interior-section-heading"><div><p class="interior-kicker">Из лаборатории</p><h2 id="lab-news-title">Новости</h2></div><p>Разработка, обновления и материалы проектов.</p></div>
+  <div class="lab-news-board">
+    <article class="lab-news-note" id="news-nlc8-nachalo-current-work" aria-labelledby="news-nlc8-nachalo-current-work-title">
+      <header class="lab-news-meta"><p class="lab-news-category">Разработка NLC 8</p><time datetime="2026-12-02">2 декабря 2026</time></header>
+      <div class="lab-news-copy"><h3 id="news-nlc8-nachalo-current-work-title">NLC 8: Начало — над чем мы работаем</h3><p class="lab-news-summary">Сейчас LAB X12 переносит NLC 7 «Я-Меченый» на IX-Ray. Первый этап — сохранить сюжет, игровые механики и атмосферу оригинала на новой технической основе.</p>
+        <details class="lab-news-details"><summary>Читать подробнее</summary><div class="lab-news-full"><p>NLC 8: Начало — модификация для S.T.A.L.K.E.R.: Тень Чернобыля. Её основа — NLC 7 «Я-Меченый», созданная командой Сяка. Мы занимаемся переносом, исправлением несовместимостей и адаптацией игры к IX-Ray.</p><p>NLC 8 разрабатывается для Windows и Linux. Сейчас работа сосредоточена на «Начале». Расширение сюжета и фриплей относятся к следующим этапам концепции; сроки их выпуска пока не объявлены.</p><p>Концепция и обсуждение разработки доступны в теме NLC 8 на форуме. О новых материалах и изменениях будем сообщать здесь.</p><div class="lab-news-links"><a data-link="nlc8Forum" href="https://nlc-zone.ru/forum/topic/232-nlc8-nachalo-perenos-nlc-7-na-ix-ray-x64/" target="_blank" rel="noopener noreferrer">Обсуждение NLC 8 на форуме</a></div></div></details>
+      </div>
+    </article>
+  </div>
+</section>
+<!-- LAB-SECTION-NEWS-END -->
+
+  <!-- LAB-SECTION-PROJECTS-START -->
+<section id="lab-projects" class="interior-section interior-projects" aria-labelledby="lab-projects-title">
+  <div class="interior-section-heading"><div><p class="interior-kicker">Проекты</p><h2 id="lab-projects-title">Сохранить характер.<br>Продолжить задуманное.</h2></div><p>Разбираемся в механиках, переносим код и проверяем, как всё работает в самой игре.</p></div>
+
+  <div class="project-workbench">
+    <article class="interior-project-featured project-open-folder" aria-labelledby="lab-nlc8-title">
+      <div class="project-visual-leaf">
+        <figure class="interior-feature-image"><span class="project-photo-clip" aria-hidden="true"></span><img src="assets/nlc8-scene.png" alt="Вагон на фоне заброшенного промышленного комплекса из оригинального меню NLC" width="1024" height="768" loading="lazy"><figcaption>Видеофон оригинальной NLC 7 «Я-Меченый»</figcaption></figure>
+      </div>
+      <div class="interior-project-copy"><p class="interior-project-status">Основной проект · В разработке</p><h3 id="lab-nlc8-title">NLC 8</h3><p class="interior-game-definition">Модификация<br><strong>S.T.A.L.K.E.R.: Тень Чернобыля</strong></p><p>Переносим NLC 7 «Я-Меченый» на IX-Ray. Сохраняем её сюжет, механики выживания и атмосферу Зоны.</p><dl class="interior-project-facts"><div><dt>Сейчас в работе</dt><dd>NLC 8: Начало</dd></div><div><dt>Платформы</dt><dd>Windows и Linux</dd></div></dl>
+        <details class="interior-stages"><summary>Концепция: три этапа</summary><ol><li><span>Сейчас в работе</span><h4>NLC 8: Начало</h4><p>Чистый перенос NLC 7 «Я-Меченый» на IX-Ray с необходимыми исправлениями и адаптацией.</p></li><li><span>По концепции</span><h4>NLC 8: Я-Меченый</h4><p>Расширение сюжета и работа над задумками, которые остались незавершёнными в оригинале.</p></li><li><span>По концепции</span><h4>NLC 8: Наследие</h4><p>Фриплей после завершения основного сюжета.</p></li></ol><p class="interior-stage-note">Работа сосредоточена на «Начале». Следующие этапы зависят от готовности переноса; сроки пока не объявлены.</p></details>
+        <a class="interior-text-link" data-link="nlc8Forum" href="https://nlc-zone.ru/forum/topic/232-nlc8-nachalo-perenos-nlc-7-na-ix-ray-x64/" target="_blank" rel="noopener noreferrer">Разработка и обсуждение NLC 8</a>
+      </div>
+    </article>
+  </div>
+
+  <aside class="interior-nlc-note" aria-labelledby="lab-nlc-definition"><h3 id="lab-nlc-definition">Что такое NLC</h3><div><p><strong>NLC — серия масштабных модификаций для S.T.A.L.K.E.R.: Тень Чернобыля.</strong> Она меняет сюжет, задания, экономику и правила выживания. Здесь нужно внимательно слушать людей, готовиться к вылазкам и разбираться в происходящем самостоятельно.</p><p>NLC 7 «Я-Меченый» создана командой Сяка. Эта игра — основа NLC 8.</p></div></aside>
+
+  <article class="interior-project-legacy" aria-labelledby="lab-legacy-title"><img src="assets/legacy-menu.png" alt="Летящая цистерна в главном меню NLC 7: Legacy" width="1920" height="1080" loading="lazy"><div><p class="interior-project-status">Открытая бета · Windows</p><h3 id="lab-legacy-title">NLC 7: Legacy</h3><p>Дополнение к NLC Improved с изменениями механик выживания. Отдельная работа LAB X12, доступная в открытой бете.</p><div class="interior-link-row"><a class="interior-text-link" data-link="legacyDownload" href="https://www.moddb.com/mods/nlc-7-legacy/downloads/nlc-7-legacy-open-beta-17-nov-2026" target="_blank" rel="noopener noreferrer">Скачать полную сборку</a><a class="interior-text-link" data-link="legacyForum" href="https://nlc-zone.ru/forum/topic/229-nlc-7-nasledie-obt/" target="_blank" rel="noopener noreferrer">Обсуждение Legacy</a></div></div></article>
+</section>
+<!-- LAB-SECTION-PROJECTS-END -->
+
+  <!-- LAB-SECTION-TEAM-START -->
+<section id="lab-team" class="interior-section lab-staff-wall" aria-labelledby="lab-team-title"><div class="interior-section-heading"><div><p class="interior-kicker">Люди лаборатории</p><h2 id="lab-team-title">Команда</h2></div><p>Направление, код и художественное оформление проектов.</p></div>
+    <div class="lab-staff-board"><div class="interior-team-grid">
+      <article class="interior-person"><div class="lab-person-sheet"><button class="interior-portrait" type="button" data-viewer="team" data-full="assets/team/ivan.jpg" data-caption="Иван Петренко / Petrenka" style="--crop-scale:1.05;--crop-x:0%;--crop-y:-4%" aria-label="Увеличить портрет Ивана Петренко"><span class="interior-portrait-frame"><img src="assets/team/ivan.jpg" alt="Иван Петренко — Petrenka" width="1254" height="1254" loading="lazy"></span><span class="interior-photo-action">Рассмотреть портрет</span></button><div class="interior-person-name"><h3>Иван Петренко</h3><p>Petrenka</p></div><p class="interior-person-role">Направление проектов<br>и игровой дизайн</p><p>Определяет направление NLC 8, принимает решения по игровым механикам и координирует работу команды. Ведёт общение с игроками.</p></div></article>
+      <article class="interior-person"><div class="lab-person-sheet"><button class="interior-portrait" type="button" data-viewer="team" data-full="assets/team/kostya.png" data-caption="Костя / kilolife aka skrigger" style="--crop-scale:1.08;--crop-x:4%;--crop-y:3%" aria-label="Увеличить портрет Кости"><span class="interior-portrait-frame"><img src="assets/team/kostya.png" alt="Костя — kilolife aka skrigger" width="640" height="640" loading="lazy"></span><span class="interior-photo-action">Рассмотреть портрет</span></button><div class="interior-person-name"><h3>Костя</h3><p>kilolife aka skrigger</p></div><p class="interior-person-role">Программирование</p><p>Переносит NLC 7 «Я-Меченый» на IX-Ray, адаптирует игровой код и ведёт репозиторий.</p></div></article>
+      <article class="interior-person"><div class="lab-person-sheet"><button class="interior-portrait" type="button" data-viewer="team" data-full="assets/team/artem.jpg" data-caption="Артём / VeNoMMaNs" style="--crop-scale:1.5;--crop-x:-5%;--crop-y:-7.5%" aria-label="Увеличить портрет Артёма"><span class="interior-portrait-frame"><img src="assets/team/artem.jpg" alt="Артём — VeNoMMaNs" width="640" height="640" loading="lazy"></span><span class="interior-photo-action">Рассмотреть портрет</span></button><div class="interior-person-name"><h3>Артём</h3><p>VeNoMMaNs</p></div><p class="interior-person-role">Арт-дирекция</p><p>Отвечает за художественное направление и оформление NLC 8.</p></div></article>
+    </div>
+    </div>
+    <aside class="interior-support"><p>Поддержать работу команды можно на Boosty.</p><a data-link="boosty" href="https://boosty.to/labx12" target="_blank" rel="noopener noreferrer">LAB X12 на Boosty</a></aside>
+  </section>
+<!-- LAB-SECTION-TEAM-END -->
+
+  <!-- LAB-SECTION-MEDIA-START -->
+<section id="lab-media" class="interior-section lab-media-workspace" aria-labelledby="lab-media-title"><div class="interior-section-heading"><div><p class="interior-kicker">Материалы проектов</p><h2 id="lab-media-title">Медиа</h2></div><a class="interior-text-link" data-link="youtube" href="https://www.youtube.com/@LabX12" target="_blank" rel="noopener noreferrer">Канал LAB X12 на YouTube</a></div>
+    <div class="lab-viewing-table"><div class="interior-media-grid"><figure id="media-nlc8-original-menu"><button type="button" class="interior-media-trigger" data-viewer="media" data-full="assets/nlc8-scene.png" data-caption="NLC 8: Начало — кадр видеофона оригинального меню NLC 7 «Я-Меченый»" aria-label="Рассмотреть кадр оригинального меню NLC"><img src="assets/nlc8-scene.png" alt="Промышленный пейзаж с цистерной в оригинальном меню NLC" width="1024" height="768" loading="lazy"><span>Рассмотреть</span></button><figcaption><strong>NLC 8: Начало</strong><span>Видеофон оригинального меню NLC 7</span></figcaption></figure>
+<figure id="media-legacy-menu"><button type="button" class="interior-media-trigger" data-viewer="media" data-full="assets/legacy-menu.png" data-caption="NLC 7: Legacy — главное меню, ноябрь 2026" aria-label="Рассмотреть главное меню NLC 7: Legacy"><img src="assets/legacy-menu.png" alt="Главное меню NLC 7: Legacy с летящим вагоном" width="1920" height="1080" loading="lazy"><span>Рассмотреть</span></button><figcaption><strong>NLC 7: Legacy</strong><span>Главное меню · Ноябрь 2026</span></figcaption></figure></div></div>
+</section>
+<!-- LAB-SECTION-MEDIA-END -->
+
+  <!-- LAB-SECTION-DOWNLOADS-START -->
+<section id="lab-downloads" class="interior-section lab-tools-area" aria-labelledby="lab-downloads-title">
+  <div class="interior-section-heading"><div><p class="interior-kicker">Инструменты LAB X12</p><h2 id="lab-downloads-title">Лаунчер для Legacy</h2></div><p>Запуск установленной игры, выбор языка, инструкция и ссылки сообщества.</p></div>
+  <div class="interior-download lab-tool-bench">
+    <figure class="lab-launcher-case">
+      <span class="lab-rivet lab-rivet-tl" aria-hidden="true"></span><span class="lab-rivet lab-rivet-tr" aria-hidden="true"></span><span class="lab-rivet lab-rivet-bl" aria-hidden="true"></span><span class="lab-rivet lab-rivet-br" aria-hidden="true"></span>
+      <div class="lab-case-label"><span>LAB X12</span><span>Launcher / Legacy</span></div>
+      <div class="lab-launcher-screen"><img src="assets/launcher.png" alt="LabX12 Launcher для NLC 7: Legacy" width="1022" height="581" loading="lazy"></div>
+      <figcaption>Текущая версия LabX12 Launcher</figcaption>
+      <div class="lab-case-vents" aria-hidden="true"></div>
+    </figure>
+    <div class="interior-download-copy lab-tool-instructions">
+      <div class="lab-instruction-paper">
+        <p class="lab-instruction-label">Пакет запуска</p>
+        <h3>LabX12 Launcher</h3><p>Отдельный пакет для уже установленной NLC 7: Legacy. Архив содержит лаунчер и настройки.</p>
+        <a class="interior-download-button" data-download-launcher data-link="launcher" href="downloads/LabX12-Launcher-Legacy.zip" download="LabX12-Launcher-Legacy.zip">Скачать для Windows</a>
+        <p class="interior-download-meta">ZIP · 625 КБ · RU / EN / UA</p>
+        <p class="interior-download-note">Лаунчер запускает игру. Полная сборка скачивается отдельно.</p>
+        <a class="interior-text-link" data-link="legacyDownload" href="https://www.moddb.com/mods/nlc-7-legacy/downloads/nlc-7-legacy-open-beta-17-nov-2026" target="_blank" rel="noopener noreferrer">Полная сборка NLC 7: Legacy</a>
+        <details class="interior-install"><summary>Как установить</summary><ol><li>Закройте игру. Распакуйте EXE и папку <code>LabX12</code> в корень Legacy, рядом с <code>fsgame.ltx</code> и <code>bin_x64</code>.</li><li>Откройте <code>LabX12 Launcher.exe</code>, выберите язык и нажмите «Играть».</li></ol><p>Если меняли лаунчер вручную, сохраните свою копию перед заменой.</p></details>
+        <details class="interior-checksum"><summary>Проверить архив · SHA-256</summary><p>Размер: 639 982 байта.</p><code>ed24ac3cbff6aac18c6703cd0228b3b15a05d90679bcf855e3d81aab60f295c7</code></details>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- LAB-SECTION-DOWNLOADS-END -->
+
+  <section id="lab-contact" class="interior-section interior-contact" aria-labelledby="lab-contact-title"><div class="interior-section-heading"><div><p class="interior-kicker">На связи</p><h2 id="lab-contact-title">Хорошие моды<br>собирают своих.</h2></div><p>Новости, вопросы, сообщения об ошибках и разговоры о проектах — на наших площадках.</p></div><div class="interior-community-links"><a data-link="discord" href="https://discord.gg/jsCnRwwQPS" target="_blank" rel="noopener noreferrer"><strong>Discord</strong><span>Команда и сообщество</span></a><a data-link="nlc8Forum" href="https://nlc-zone.ru/forum/topic/232-nlc8-nachalo-perenos-nlc-7-na-ix-ray-x64/" target="_blank" rel="noopener noreferrer"><strong>Форум NLC</strong><span>Концепция и разработка NLC 8</span></a><a data-link="youtube" href="https://www.youtube.com/@LabX12" target="_blank" rel="noopener noreferrer"><strong>YouTube</strong><span>Канал LAB X12</span></a></div></section>
+
+  <footer class="interior-footer"><span>LAB X12</span><p>Команда разработчиков игровых модификаций.</p><a href="#lobby-title">В начало</a></footer>
+
+  <dialog id="interior-lightbox" class="interior-viewer" aria-labelledby="interior-viewer-title"><form method="dialog"><button class="interior-viewer-close" aria-label="Закрыть изображение">×</button></form><div class="interior-viewer-frame"><img class="interior-viewer-image" alt=""><p class="interior-viewer-error" hidden>Не удалось загрузить изображение.</p></div><div class="interior-viewer-caption"><p id="interior-viewer-title" aria-live="polite"></p><div class="interior-viewer-controls"><button type="button" data-viewer-step="-1" aria-label="Предыдущее изображение">Назад</button><span class="interior-viewer-count" aria-live="polite"></span><button type="button" data-viewer-step="1" aria-label="Следующее изображение">Дальше</button></div></div></dialog>
+</section>
+<!-- LAB-INTERIOR-END -->
+</main>
+<dialog id="manual-dialog" aria-labelledby="manual-title"><form method="dialog"><button class="close-manual" aria-label="Закрыть инструкцию">×</button></form><p class="paper-eyebrow">Записка к прибору</p><h2 id="manual-title">Сначала выясни код.<br>Потом отправь его замку.</h2><p>Нажми на кодовый замок рядом с дверью, чтобы открыть прибор.</p><ol><li><strong>Включи тумблер.</strong> Для анализа нужен код из четырёх разных цифр. Ноль тоже может быть первым.</li><li><strong>Набери вариант и нажми зелёную ↵.</strong> При включённом приборе код попадёт в дешифратор, а результат — в историю. Дверь на этом шаге не открывается. Левый столбец показывает, сколько цифр есть в коде. Правый — сколько из них на своих местах. Каждая зелёная лампа означает одно совпадение. Это счётчики: верхняя лампа не обозначает первую цифру. Совпадения по месту справа входят в общее число слева.</li><li><strong>Сопоставляй проверки.</strong> Есть восемь пробных проверок. Нажимай на сохранённые комбинации, чтобы сравнивать их показания. Просмотр истории не расходует проверки. Стрелки ↑ ↓ тоже выбирают записи.</li><li><strong>Когда код найден — выключи тумблер.</strong> Четыре зелёные лампы в каждом столбце подтверждают правильный код. Выключение сбрасывает историю и ввод, поэтому запомни код. Набери его заново и нажми зелёную ↵: теперь его проверит замок.</li></ol><p class="warning-note">В обоих режимах можно ввести не больше четырёх цифр. Лишняя цифра не вводится и не включает тревогу. Повтор цифры при наборе не принимается: выбери другую цифру или исправь ввод. Кнопки C и ← на пустом поле ничего не делают. Удержание клавиши не повторяет действие; двойной щелчок по зелёной ↵ не отправляет код дважды. Тревога включается при отправке неполного или уже проверенного варианта, варианта с повторениями либо девятой проверки. До нажатия зелёной ↵ набор и исправление цифр не блокируют прибор. Чтобы сбросить подбор и тревогу, выключи тумблер. Очистятся ввод, история, лампы и счётчик; код замка останется прежним. Если закрыть прибор красной × и подключиться заново, код изменится.</p><p class="manual-controls"><b>C</b> — очистить ввод · <b>←</b> — стереть цифру · <b>×</b> — закрыть прибор без отправки кода.<br>На клавиатуре: цифры, Enter, Backspace, Delete, ↑ ↓ и Esc.</p><form method="dialog"><button class="paper-button">Разобрался</button></form></dialog>
+<!-- LAB-HISTORY-START -->
+<dialog id="history-dialog" class="history-dialog" aria-labelledby="history-panel-title">
+  <header class="history-panel-heading">
+    <div><p>ДЕШИФРАТОР ВЕРГАСА</p><h2 id="history-panel-title">История проверок</h2></div>
+    <form method="dialog"><button class="history-panel-close" aria-label="Закрыть историю">×</button></form>
+  </header>
+  <div id="history-panel-grid" class="history-panel-grid" role="group" aria-label="Проверенные комбинации"></div>
+  <section id="history-panel-feedback" class="history-panel-feedback" aria-label="Показания выбранной проверки" hidden>
+    <div>
+      <p class="history-panel-selected-label">Выбрана проверка</p>
+      <strong id="history-panel-code" class="history-panel-selected-code"></strong>
+      <p id="history-panel-summary" class="history-panel-summary" aria-live="polite" aria-atomic="true"></p>
+    </div>
+    <figure class="history-panel-lamp"><img id="history-panel-amount" alt="Совпавших цифр: 0"><figcaption>ЦИФРЫ</figcaption></figure>
+    <figure class="history-panel-lamp"><img id="history-panel-places" alt="Цифр на своих местах: 0"><figcaption>МЕСТА</figcaption></figure>
+  </section>
+</dialog>
+<!-- LAB-HISTORY-END -->
+<noscript><div class="noscript">Для работы дешифратора включите JavaScript в браузере.</div></noscript>
+</body></html>
